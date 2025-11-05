@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Adiysk</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" data-site-section data-section-title="Navigation">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">
+        <img src="assets/adiysk-logo.png" alt="Adiysk logo" />
+        <span class="brand-name">Adiysk</span>
+      </a>
+      <nav>
+        <a href="solutions.html">Solutions</a>
+        <a href="stories.html">Customer Stories</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <span id="authGreeting" class="auth-greeting hidden" aria-live="polite"></span>
+        <button id="authTrigger" type="button" class="cta primary">Start here</button>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme">
+          <span class="theme-toggle__icon">🌙</span>
+        </button>
+        <div id="profileMenuWrapper" class="profile-menu-wrapper hidden">
+          <button
+            id="profileButton"
+            type="button"
+            class="profile-avatar"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="profileMenu"
+          >
+            <span id="profileInitial">A</span>
+          </button>
+          <div id="profileMenu" class="profile-menu hidden" role="menu">
+            <div class="profile-menu-header">
+              <p id="profileName">Guest</p>
+              <p id="profileUsername">@guest</p>
+            </div>
+            <button type="button" class="profile-menu-item" data-profile-action="profile">Profile</button>
+            <button type="button" class="profile-menu-item" data-profile-action="settings">Settings</button>
+            <button type="button" class="profile-menu-item danger" id="profileLogout">Log out</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section surface" data-site-section data-section-title="Contact Hero">
+      <div class="container contact">
+        <div>
+          <h1 class="page-title">Partner with the Adiysk team.</h1>
+          <p class="page-subtitle">Whether you’re launching your first storefront, orchestrating multi-brand operations, or joining the Adiysk marketplace, our strategists help you ship faster.</p>
+          <div class="contact-details">
+            <p><strong>HQ:</strong> 221 Market Street, Suite 400, San Francisco, CA</p>
+            <p><strong>Enterprise &amp; sales:</strong> <a href="mailto:sales@adiysk.com">sales@adiysk.com</a></p>
+            <p><strong>Support &amp; success:</strong> <a href="mailto:support@adiysk.com">support@adiysk.com</a></p>
+            <p><strong>Partnerships:</strong> <a href="mailto:partners@adiysk.com">partners@adiysk.com</a></p>
+          </div>
+          <div class="hero-actions centered">
+            <button class="cta primary" type="button" data-open-auth="signup">Join the beta waitlist</button>
+            <button class="cta ghost" type="button" data-open-assistant>Ask the AI concierge</button>
+          </div>
+        </div>
+        <form class="contact-form">
+          <div class="field-group">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" type="text" placeholder="Jordan Avery" required />
+            </div>
+            <div class="field">
+              <label for="email">Work Email</label>
+              <input id="email" type="email" placeholder="you@brand.com" required />
+            </div>
+          </div>
+          <div class="field-group">
+            <div class="field">
+              <label for="company">Company</label>
+              <input id="company" type="text" placeholder="Adiysk Collective" />
+            </div>
+            <div class="field">
+              <label for="role">Role</label>
+              <input id="role" type="text" placeholder="Founder, Head of Ops, etc." />
+            </div>
+          </div>
+          <div class="field-group">
+            <div class="field">
+              <label for="usecase">Primary focus</label>
+              <select id="usecase">
+                <option value="launch">Launch storefront</option>
+                <option value="automation">Automate marketing &amp; ops</option>
+                <option value="marketplace">Join marketplace</option>
+                <option value="enterprise">Enterprise partnership</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="timeline">Launch timeline</label>
+              <select id="timeline">
+                <option value="now">Ready now</option>
+                <option value="30">Within 30 days</option>
+                <option value="90">60–90 days</option>
+                <option value="future">Exploring options</option>
+              </select>
+            </div>
+          </div>
+          <div class="field full">
+            <label for="message">Tell us about your goals</label>
+            <textarea id="message" rows="4" placeholder="Share what you’re building, where automation can help, and who will join the conversation." required></textarea>
+          </div>
+          <button type="submit" class="cta primary full">Schedule my session</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" data-site-section data-section-title="Specialist Tracks">
+      <div class="container feature-grid">
+        <article class="feature-card">
+          <div class="icon">🛠️</div>
+          <h3>Launch architects</h3>
+          <p>Work with Adiysk experts to design your storefront, migrate data, and script AI copilots tailored to your workflows.</p>
+          <ul>
+            <li>Foundational strategy session</li>
+            <li>Storefront theme personalization</li>
+            <li>Automation Brain onboarding</li>
+          </ul>
+        </article>
+        <article class="feature-card">
+          <div class="icon">🤝</div>
+          <h3>Marketplace partnerships</h3>
+          <p>Co-create collections, cross-promotions, and bundled offerings inside the Adiysk digital mall.</p>
+          <ul>
+            <li>Joint go-to-market planning</li>
+            <li>Editorial and placement roadmap</li>
+            <li>Shared analytics workspace</li>
+          </ul>
+        </article>
+        <article class="feature-card">
+          <div class="icon">🌍</div>
+          <h3>Global enterprises</h3>
+          <p>Deploy Adiysk across regions with governance, integrations, and compliance tailored to your organization.</p>
+          <ul>
+            <li>Enterprise enablement squad</li>
+            <li>Security &amp; compliance review</li>
+            <li>Custom integration blueprint</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" data-site-section data-section-title="Footer">
+    <div class="container footer-content">
+      <div>
+        <a href="index.html" class="brand">
+          <img src="assets/adiysk-logo.png" alt="Adiysk logo" />
+          <span class="brand-name">Adiysk</span>
+        </a>
+        <p>© 2025 Adiysk. Built to empower world-class customer experiences.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Security</a>
+        <a href="#">Status</a>
+        <a href="#">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="assistantWrapper" class="assistant-wrapper collapsed">
+    <button id="assistantToggle" class="assistant-toggle" type="button" aria-label="Toggle assistant">
+      <span class="toggle-icon">💬</span>
+    </button>
+    <div class="assistant-panel" role="dialog" aria-label="Adiysk Assistant">
+      <header class="assistant-header">
+        <div>
+          <h3>Adiysk Assistant</h3>
+          <p>Ask about anything on this page.</p>
+        </div>
+        <button id="assistantClose" class="assistant-close" type="button" aria-label="Minimize assistant">×</button>
+      </header>
+      <main id="chatLog" class="chat-log"></main>
+      <form id="chatForm" class="chat-form">
+        <div class="chat-input">
+          <textarea id="messageInput" rows="2" placeholder="Ask how Adiysk can help..." required></textarea>
+          <button type="submit" class="chat-submit" aria-label="Send message">
+            <span class="chat-submit__icon" aria-hidden="true">➤</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="captchaOverlay" class="auth-overlay hidden" role="presentation"></div>
+  <section
+    id="captchaModal"
+    class="captcha-modal hidden"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="captchaModalHeading"
+    data-recaptcha-key="6LdtuuQrAAAAAIHIknWdWFsWCuk7TOPeWXh65WUG"
+  >
+    <button id="captchaClose" class="auth-close" type="button" aria-label="Close verification dialog">×</button>
+    <header class="auth-header">
+      <h3 id="captchaModalHeading">Verify to continue</h3>
+      <p>Please confirm you are human before accessing your Adiysk account.</p>
+    </header>
+    <div class="recaptcha-container" data-mode="gate">
+      <div id="gateRecaptcha" class="recaptcha-placeholder" aria-live="polite"></div>
+      <p id="gateRecaptchaError" class="auth-error" role="alert"></p>
+    </div>
+    <button id="captchaProceed" class="cta primary full" type="button" disabled>Continue to sign in</button>
+  </section>
+
+  <div id="authOverlay" class="auth-overlay hidden" role="presentation"></div>
+  <section
+    id="authModal"
+    class="auth-modal hidden"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="authModalHeading"
+    data-recaptcha-key="6LdtuuQrAAAAAIHIknWdWFsWCuk7TOPeWXh65WUG"
+  >
+    <button id="authClose" class="auth-close" type="button" aria-label="Close authentication dialog">×</button>
+    <header class="auth-header">
+      <h3 id="authModalHeading">Welcome back</h3>
+      <p id="authSubheading">Sign in to access your Adiysk workspace.</p>
+    </header>
+    <form id="signupForm" class="auth-form" data-mode="signup">
+      <div class="field-group">
+        <div class="field">
+          <label for="signupFirstName">First name</label>
+          <input id="signupFirstName" type="text" autocomplete="given-name" required placeholder="Jordan" />
+        </div>
+        <div class="field">
+          <label for="signupLastName">Last name</label>
+          <input id="signupLastName" type="text" autocomplete="family-name" required placeholder="Avery" />
+        </div>
+      </div>
+      <div class="field">
+        <label for="signupEmail">Email</label>
+        <input id="signupEmail" type="email" autocomplete="email" required placeholder="you@example.com" />
+      </div>
+      <div class="field">
+        <label for="signupUsername">Username</label>
+        <input id="signupUsername" type="text" autocomplete="username" required placeholder="adiysk_ops" pattern="^[A-Za-z0-9_.-]{3,}$" />
+      </div>
+      <div class="field">
+        <label for="signupPassword">Password</label>
+        <input id="signupPassword" type="password" autocomplete="new-password" required placeholder="At least 8 characters" minlength="8" />
+      </div>
+      <div class="recaptcha-container" data-mode="signup">
+        <div id="signupRecaptcha" class="recaptcha-placeholder" aria-live="polite"></div>
+        <p id="signupRecaptchaError" class="auth-error" role="alert"></p>
+      </div>
+      <div id="signupError" class="auth-error" role="alert"></div>
+      <button type="submit" class="cta primary auth-submit">Sign up</button>
+      <p class="auth-switch">
+        Already have an account?
+        <button type="button" id="showSigninLink" class="auth-switch-link">Sign in</button>
+      </p>
+    </form>
+    <form id="signinForm" class="auth-form hidden" data-mode="signin">
+      <div class="field">
+        <label for="signinEmail">Email</label>
+        <input id="signinEmail" type="email" autocomplete="email" required placeholder="you@example.com" />
+      </div>
+      <div class="field">
+        <label for="signinPassword">Password</label>
+        <input id="signinPassword" type="password" autocomplete="current-password" required placeholder="••••••••" />
+      </div>
+      <div class="recaptcha-container" data-mode="signin">
+        <div id="signinRecaptcha" class="recaptcha-placeholder" aria-live="polite"></div>
+        <p id="signinRecaptchaError" class="auth-error" role="alert"></p>
+      </div>
+      <div id="signinError" class="auth-error" role="alert"></div>
+      <button type="submit" class="cta primary full">Sign in</button>
+      <p class="auth-switch">
+        New to Adiysk?
+        <button type="button" id="showStartLink" class="auth-switch-link">Start here</button>
+      </p>
+    </form>
+    <div class="auth-divider"><span>or</span></div>
+    <button id="googleSignIn" type="button" class="google-btn">
+      <span class="google-icon">G</span>
+      Continue with Google
+    </button>
+  </section>
+
+  <script>
+    window.__FIREBASE_CONFIG = {
+      apiKey: 'AIzaSyBwjDpAajsiew7lkDB2CPl-CNeMtwfnHD4',
+      authDomain: 'adiysk.firebaseapp.com',
+      projectId: 'adiysk',
+      appId: '1:595137080695:web:619825f569cd0751c9c572'
+    };
+  </script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

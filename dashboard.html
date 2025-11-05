@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adiysk Personal Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body" data-site-section data-section-title="Personal Home">
+  <div class="dashboard-shell">
+    <aside class="dashboard-sidebar">
+      <div class="dashboard-brand">
+        <img src="assets/adiysk-logo.png" alt="Adiysk logo" />
+        <div>
+          <p class="dashboard-welcome">Welcome</p>
+          <h2>Adiysk Home</h2>
+        </div>
+      </div>
+      <nav class="dashboard-nav" aria-label="Personal navigation">
+        <a href="#overview" class="dashboard-nav__item active">
+          <span class="dashboard-nav__icon">🏠</span>
+          <span>Overview</span>
+        </a>
+        <a href="#journey" class="dashboard-nav__item">
+          <span class="dashboard-nav__icon">🧭</span>
+          <span>Commerce journey</span>
+        </a>
+        <a href="#tasks" class="dashboard-nav__item">
+          <span class="dashboard-nav__icon">✅</span>
+          <span>Today's focus</span>
+        </a>
+        <a href="#insights" class="dashboard-nav__item">
+          <span class="dashboard-nav__icon">📊</span>
+          <span>Signals & insights</span>
+        </a>
+        <a href="#ai" class="dashboard-nav__item">
+          <span class="dashboard-nav__icon">🤖</span>
+          <span>AI copilots</span>
+        </a>
+      </nav>
+      <footer class="dashboard-sidebar__footer">
+        <button type="button" class="cta ghost dashboard-logout" id="dashboardLogout">Sign out</button>
+      </footer>
+    </aside>
+
+    <main class="dashboard-main" id="overview">
+      <header class="dashboard-header">
+        <div class="dashboard-header__primary">
+          <p class="dashboard-eyebrow" id="dashboardDate">Today</p>
+          <h1 id="dashboardGreeting">Your personal operating cockpit</h1>
+          <p class="dashboard-lede">Here's what Adiysk is orchestrating for you today across storefronts, automations, and customers.</p>
+        </div>
+        <div class="dashboard-actions">
+          <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme">
+            <span class="theme-toggle__icon">🌙</span>
+          </button>
+          <button class="cta secondary" type="button">Invite teammate</button>
+          <button class="cta primary" type="button">Launch workspace</button>
+        </div>
+      </header>
+
+      <section class="dashboard-panels" aria-label="Primary overview">
+        <article class="dashboard-panel" id="journey">
+          <header>
+            <h3>Commerce journey</h3>
+            <button type="button" class="dashboard-link">View roadmap</button>
+          </header>
+          <ol class="dashboard-steps">
+            <li>
+              <span class="step-badge done">1</span>
+              <div>
+                <h4>Brand foundation</h4>
+                <p>Visual identity, tone of voice, and audience segments finalized.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-badge active">2</span>
+              <div>
+                <h4>Product orchestration</h4>
+                <p>Catalog synced across channels; SKU health checks in progress.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-badge">3</span>
+              <div>
+                <h4>Automation spin-up</h4>
+                <p>Configure lifecycle automations so every touchpoint feels personal.</p>
+              </div>
+            </li>
+          </ol>
+        </article>
+
+        <article class="dashboard-panel" id="tasks">
+          <header>
+            <h3>Today's focus</h3>
+            <button type="button" class="dashboard-link">See full planner</button>
+          </header>
+          <ul class="dashboard-tasklist" role="list">
+            <li>
+              <span class="task-status task-status--inflight">In progress</span>
+              <div>
+                <h4>Launch waitlist campaign</h4>
+                <p>Preview AI-generated sequences for premium drop.</p>
+              </div>
+              <button type="button" class="dashboard-chip">Open campaign</button>
+            </li>
+            <li>
+              <span class="task-status task-status--new">New</span>
+              <div>
+                <h4>Review conversion bar</h4>
+                <p>Test checkout variation with loyalty pulse.</p>
+              </div>
+              <button type="button" class="dashboard-chip">Prototype</button>
+            </li>
+            <li>
+              <span class="task-status task-status--blocked">Blocked</span>
+              <div>
+                <h4>Sync support playbooks</h4>
+                <p>Awaiting ops sign-off on escalations.</p>
+              </div>
+              <button type="button" class="dashboard-chip">Ping ops</button>
+            </li>
+          </ul>
+        </article>
+
+        <article class="dashboard-panel" id="insights">
+          <header>
+            <h3>Signals & insights</h3>
+            <button type="button" class="dashboard-link">Explore analytics</button>
+          </header>
+          <div class="dashboard-insights-grid">
+            <div class="insight-card">
+              <h4>32% lift</h4>
+              <p>Automated post-purchase flows drove a 32% lift in repeat purchases week-over-week.</p>
+            </div>
+            <div class="insight-card">
+              <h4>Top SKU</h4>
+              <p>"Monolith Studio Set" is pacing at 140% of forecast with low churn risk.</p>
+            </div>
+            <div class="insight-card">
+              <h4>At-risk segment</h4>
+              <p>Subscribers at month 3 show a drop in engagement. Trigger a retention nurture.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="dashboard-panel" id="ai">
+          <header>
+            <h3>AI copilots</h3>
+            <button type="button" class="dashboard-link">Configure</button>
+          </header>
+          <div class="dashboard-ai">
+            <div class="ai-card">
+              <h4>Campaign composer</h4>
+              <p>Drafting two new seasonal flows for apparel and accessories.</p>
+              <button type="button" class="cta ghost">Review drafts</button>
+            </div>
+            <div class="ai-card">
+              <h4>Inventory sentinel</h4>
+              <p>Monitoring 14 SKUs with variance alerts across Shopify + retail POS.</p>
+              <button type="button" class="cta ghost">View signals</button>
+            </div>
+            <div class="ai-card">
+              <h4>Support guide</h4>
+              <p>Training on 65 resolved tickets to improve tone and resolution time.</p>
+              <button type="button" class="cta ghost">Tune model</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <div id="dashboardGuard" class="dashboard-guard hidden" role="alert" aria-live="assertive">
+    <div class="dashboard-guard__content">
+      <div class="dashboard-guard__icon">🔒</div>
+      <h2>Sign-in failed</h2>
+      <p>You're login process failed or is not authorized. Please try again.</p>
+      <button class="cta ghost" type="button" id="dashboardGuardHome">Return to home screen</button>
+    </div>
+  </div>
+
+  <div id="assistantWrapper" class="assistant-wrapper collapsed">
+    <button id="assistantToggle" class="assistant-toggle" type="button" aria-label="Toggle assistant">
+      <span class="toggle-icon">💬</span>
+    </button>
+    <div class="assistant-panel" role="dialog" aria-label="Adiysk Assistant">
+      <header class="assistant-header">
+        <div>
+          <h3>Adiysk Assistant</h3>
+          <p>Ask about anything in your workspace.</p>
+        </div>
+        <button id="assistantClose" class="assistant-close" type="button" aria-label="Minimize assistant">×</button>
+      </header>
+      <main id="chatLog" class="chat-log"></main>
+      <form id="chatForm" class="chat-form">
+        <div class="chat-input">
+          <textarea id="messageInput" rows="2" placeholder="Ask how Adiysk can help..." required></textarea>
+          <button type="submit" class="chat-submit" aria-label="Send message">
+            <span class="chat-submit__icon" aria-hidden="true">➤</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "groq-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "firebase": "^10.12.2"
+  }
+}
